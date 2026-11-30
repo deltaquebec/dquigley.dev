@@ -4,7 +4,7 @@ title: Research Interests
 permalink: /research/
 ---
 
-I am interested in _meaning_, broadly construed. My work treats meaning, reasoning, and abstraction as mathematical objects. What has drawn me lately is the discipline these share, in that each takes an informal notion, fixes it as a precise object, then check that object against something that could have falsified it. I take meaning, inference, and abstraction to be the real targets, and the behavior of learning intelligences to be where they have become something we can measure.
+I am interested in _meaning_, broadly construed. My work treats meaning, reasoning, and abstraction as mathematical objects.
 
 ### Vector logic for formal semantics
 
@@ -22,7 +22,13 @@ Analogy problems ask a solver to extract a change from a demonstrated pair and t
 
 These results predict where human answers should split, and identify the problems on which a correct output can follow from an unintended rule. With colleagues, I am developing a calculus of relations with the expressive power of first-order logic, for stating rival theories and evaluating their relative computational costs.
 
+### Semantic geometry
 
+For a fuller exposition, see: [Semantic geometry](/assets/research/research_statement_phase_meaning.pdf).
+
+I study the consequences of representing meaning in a vector space, a choice shared by distributional semantics, conceptual spaces, knowledge graph embeddings, quantum models of cognition, and neural language models. Each version fixes properties that hold whatever the data: the field determines which quantities are observable; the comparison form determines which axioms similarity obeys; the shape of the point cloud determines which predicates a linear decoder can recover; the decoder determines whether truth stays sharp under compression. I derive these properties as theorems and test them against the measured geometry of learned representations and against human judgment. My vector logic settles the real, linear case, and my current work follows meaning into complex and quantum state spaces.
+
+Against calibrated null models, word embeddings show low intrinsic dimension and diffuse positive curvature. Under cosine geometry, their apparent tree-like organization and hub words also appear in a Gaussian matched to their covariance. In a Hilbert-space semantics, a predicate sharply true of one entity and sharply false of another forces their state vectors to be orthogonal. Sharp truth then costs one dimension per distinct truth profile, and compression below that count forces graded membership, the pattern human categories show. Similarity judgments leave the relative phase of complex representations undetermined. Judgments about combined concepts, such as disjunctions, can fix it. My instruments include CBIRD, a complex-valued BERT encoder. I plan to test these choices at child-scale data budgets, where they should matter most. An open question is whether graded human membership judgments factor through the Born rule in fewer dimensions than a linear decoder needs.
 
 
 
